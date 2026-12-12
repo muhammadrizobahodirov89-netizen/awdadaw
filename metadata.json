@@ -1,0 +1,6 @@
+{
+  "name": "G'ilof Studio",
+  "description": "Telefon g'iloflari va mobil aksessuarlar do'koni — sun'iy intellekt sotuvchi-konsultant va tezkor buyurtma platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
